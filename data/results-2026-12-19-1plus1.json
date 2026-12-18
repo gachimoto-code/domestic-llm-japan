@@ -1,0 +1,146 @@
+{
+  "executed_at": "2026-12-19T04:39+09:00",
+  "region": "ap-northeast-1",
+  "system": "Reply with only the answer number.",
+  "prompt": "1+1=",
+  "maxTokens": "1 (Haiku 5.5のみ条件確認で2)",
+  "thinking": "disabled",
+  "excluded": "Claude Sonnet 4.5 (Legacyアクセス拒否のため除外)",
+  "usd_jpy": 161.636,
+  "total_usd": 0.0006454140000000001,
+  "total_jpy": 0.10432213730400001,
+  "tuning_run_usd": 1.65e-06,
+  "results": [
+    {
+      "model": "Claude Haiku 5.5",
+      "jp_profile_id": "jp.anthropic.claude-haiku-5-5",
+      "ok": true,
+      "inputTokens": 22,
+      "outputTokens": 2,
+      "totalTokens": 24,
+      "stopReason": "max_tokens",
+      "latencyMs": 448,
+      "content": [
+        {
+          "text": "2\n\n"
+        }
+      ],
+      "note": "条件確認でmaxTokens=2。別途、思考オフ確認の1回（入力10/出力1、出力「1」）も実行",
+      "cost_usd": 3.52e-06
+    },
+    {
+      "model": "Amazon Nova 2 Lite",
+      "jp_profile_id": "jp.amazon.nova-2-lite-v1:0",
+      "ok": true,
+      "inputTokens": 57,
+      "outputTokens": 2,
+      "totalTokens": 59,
+      "stopReason": "max_tokens",
+      "latencyMs": 310,
+      "wallMs": 2197,
+      "content": [
+        {
+          "text": "The"
+        }
+      ],
+      "note": "",
+      "cost_usd": 2.9194e-05
+    },
+    {
+      "model": "Claude Haiku 4.5",
+      "jp_profile_id": "jp.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "ok": true,
+      "inputTokens": 19,
+      "outputTokens": 1,
+      "totalTokens": 20,
+      "stopReason": "max_tokens",
+      "latencyMs": 430,
+      "wallMs": 2369,
+      "content": [],
+      "note": "",
+      "cost_usd": 2.64e-05
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "jp_profile_id": "jp.anthropic.claude-sonnet-5-5",
+      "ok": true,
+      "inputTokens": 23,
+      "outputTokens": 1,
+      "totalTokens": 24,
+      "stopReason": "max_tokens",
+      "latencyMs": 404,
+      "wallMs": 4043,
+      "content": [
+        {
+          "text": "2"
+        }
+      ],
+      "note": "思考オフ指定がエラーだったため指定なしで再試行: el, send \"thinking\": {\"type\": \"between_tools\"} instead of {\"type\": \"disabled\"}. The model does not think before responding. The short updates it writes between tool calls come back as thinking blocks.",
+      "cost_usd": 6.16e-05
+    },
+    {
+      "model": "Claude Sonnet 4.6",
+      "jp_profile_id": "jp.anthropic.claude-sonnet-4-6",
+      "ok": true,
+      "inputTokens": 20,
+      "outputTokens": 1,
+      "totalTokens": 21,
+      "stopReason": "max_tokens",
+      "latencyMs": 495,
+      "wallMs": 2390,
+      "content": [],
+      "note": "",
+      "cost_usd": 8.25e-05
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "jp_profile_id": "jp.anthropic.claude-opus-5-5",
+      "ok": true,
+      "inputTokens": 23,
+      "outputTokens": 1,
+      "totalTokens": 24,
+      "stopReason": "max_tokens",
+      "latencyMs": 667,
+      "wallMs": 4385,
+      "content": [
+        {
+          "text": "2"
+        }
+      ],
+      "note": "思考オフ指定がエラーだったため指定なしで再試行: erse operation: The model returned the following errors: \"thinking.type.disabled\" is not supported for this model. Use \"thinking.type.adaptive\" and \"output_config.effort\" to control thinking behavior.",
+      "cost_usd": 0.0001232
+    },
+    {
+      "model": "Claude Opus 4.7",
+      "jp_profile_id": "jp.anthropic.claude-opus-4-7",
+      "ok": true,
+      "inputTokens": 27,
+      "outputTokens": 1,
+      "totalTokens": 28,
+      "stopReason": "max_tokens",
+      "latencyMs": 460,
+      "wallMs": 2102,
+      "content": [],
+      "note": "",
+      "cost_usd": 0.000176
+    },
+    {
+      "model": "Claude Opus 4.8",
+      "jp_profile_id": "jp.anthropic.claude-opus-4-8",
+      "ok": true,
+      "inputTokens": 21,
+      "outputTokens": 1,
+      "totalTokens": 22,
+      "stopReason": "max_tokens",
+      "latencyMs": 528,
+      "wallMs": 2207,
+      "content": [
+        {
+          "text": "2"
+        }
+      ],
+      "note": "",
+      "cost_usd": 0.000143
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "executed_at": "2026-12-19T04:38+09:00",
+  "region": "ap-northeast-1",
+  "prompt": "1",
+  "maxTokens": 1,
+  "usd_jpy": 161.636,
+  "total_usd": 0.00034577399999999997,
+  "total_jpy": 0.055889526264,
+  "results": [
+    {
+      "model": "Claude Haiku 5.5",
+      "jp_profile_id": "jp.anthropic.claude-haiku-5-5",
+      "ok": true,
+      "inputTokens": 9,
+      "outputTokens": 1,
+      "totalTokens": 10,
+      "cacheReadInputTokens": 0,
+      "cacheWriteInputTokens": 0,
+      "stopReason": "max_tokens",
+      "latencyMs": 458,
+      "content": [],
+      "note": "先行実行分",
+      "cost_usd": 1.54e-06,
+      "cost_jpy": 0.00024891944
+    },
+    {
+      "model": "Amazon Nova 2 Lite",
+      "jp_profile_id": "jp.amazon.nova-2-lite-v1:0",
+      "ok": true,
+      "inputTokens": 47,
+      "outputTokens": 2,
+      "totalTokens": 49,
+      "cacheReadInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "stopReason": "max_tokens",
+      "latencyMs": 310,
+      "wallMs": 3652,
+      "content": [
+        {
+          "text": "It"
+        }
+      ],
+      "cost_usd": 2.5234e-05,
+      "cost_jpy": 0.004078722824
+    },
+    {
+      "model": "Claude Haiku 4.5",
+      "jp_profile_id": "jp.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "ok": true,
+      "inputTokens": 9,
+      "outputTokens": 1,
+      "totalTokens": 10,
+      "cacheReadInputTokens": 0,
+      "cacheWriteInputTokens": 0,
+      "stopReason": "max_tokens",
+      "latencyMs": 423,
+      "wallMs": 2403,
+      "content": [
+        {
+          "text": "#"
+        }
+      ],
+      "cost_usd": 1.54e-05,
+      "cost_jpy": 0.0024891944000000003
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "jp_profile_id": "jp.anthropic.claude-sonnet-5-5",
+      "ok": true,
+      "inputTokens": 9,
+      "outputTokens": 1,
+      "totalTokens": 10,
+      "cacheReadInputTokens": 0,
+      "cacheWriteInputTokens": 0,
+      "stopReason": "max_tokens",
+      "latencyMs": 443,
+      "wallMs": 2164,
+      "content": [],
+      "cost_usd": 3.08e-05,
+      "cost_jpy": 0.0049783888000000005
+    },
+    {
+      "model": "Claude Sonnet 4.5",
+      "jp_profile_id": "jp.anthropic.claude-sonnet-4-5-20250929-v1:0",
+      "ok": false,
+      "wallMs": 1933,
+      "error": "aws: [ERROR]: An error occurred (ResourceNotFoundException) when calling the Converse operation: Access denied. This Model is marked by provider as Legacy and you have not been actively using the model in the last 30 days. Please upgrade to an active model on Amazon Bedrock"
+    },
+    {
+      "model": "Claude Sonnet 4.6",
+      "jp_profile_id": "jp.anthropic.claude-sonnet-4-6",
+      "ok": true,
+      "inputTokens": 9,
+      "outputTokens": 1,
+      "totalTokens": 10,
+      "cacheReadInputTokens": 0,
+      "cacheWriteInputTokens": 0,
+      "stopReason": "max_tokens",
+      "latencyMs": 554,
+      "wallMs": 2285,
+      "content": [
+        {
+          "text": "It"
+        }
+      ],
+      "cost_usd": 4.6200000000000005e-05,
+      "cost_jpy": 0.007467583200000001
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "jp_profile_id": "jp.anthropic.claude-opus-5-5",
+      "ok": true,
+      "inputTokens": 9,
+      "outputTokens": 1,
+      "totalTokens": 10,
+      "cacheReadInputTokens": 0,
+      "cacheWriteInputTokens": 0,
+      "stopReason": "max_tokens",
+      "latencyMs": 765,
+      "wallMs": 2962,
+      "content": [],
+      "cost_usd": 6.16e-05,
+      "cost_jpy": 0.009956777600000001
+    },
+    {
+      "model": "Claude Opus 4.7",
+      "jp_profile_id": "jp.anthropic.claude-opus-4-7",
+      "ok": true,
+      "inputTokens": 13,
+      "outputTokens": 1,
+      "totalTokens": 14,
+      "cacheReadInputTokens": 0,
+      "cacheWriteInputTokens": 0,
+      "stopReason": "max_tokens",
+      "latencyMs": 487,
+      "wallMs": 2522,
+      "content": [
+        {
+          "text": "It"
+        }
+      ],
+      "cost_usd": 9.9e-05,
+      "cost_jpy": 0.016001963999999997
+    },
+    {
+      "model": "Claude Opus 4.8",
+      "jp_profile_id": "jp.anthropic.claude-opus-4-8",
+      "ok": true,
+      "inputTokens": 7,
+      "outputTokens": 1,
+      "totalTokens": 8,
+      "cacheReadInputTokens": 0,
+      "cacheWriteInputTokens": 0,
+      "stopReason": "max_tokens",
+      "latencyMs": 568,
+      "wallMs": 2258,
+      "content": [
+        {
+          "text": "1"
+        }
+      ],
+      "cost_usd": 6.6e-05,
+      "cost_jpy": 0.010667976000000001
+    }
+  ]
+}

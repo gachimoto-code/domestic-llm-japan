@@ -1,0 +1,478 @@
+[
+ {
+  "model": "Nova Lite",
+  "provider": "Amazon",
+  "modelId": "amazon.nova-lite-v1:0",
+  "ok": true,
+  "output": "2",
+  "usage": {
+   "inputTokens": 12,
+   "outputTokens": 3
+  },
+  "stopReason": "end_turn",
+  "note": "first run"
+ },
+ {
+  "model": "DeepSeek V3.2",
+  "provider": "DeepSeek",
+  "modelId": "deepseek.v3.2",
+  "ok": true,
+  "output": "2",
+  "usage": {
+   "inputTokens": 15,
+   "outputTokens": 2
+  },
+  "stopReason": "end_turn",
+  "note": "first run"
+ },
+ {
+  "model": "DeepSeek-V3.1",
+  "provider": "DeepSeek",
+  "modelId": "deepseek.v3-v1:0",
+  "ok": true,
+  "output": "2",
+  "usage": {
+   "inputTokens": 15,
+   "outputTokens": 2
+  },
+  "stopReason": "end_turn",
+  "note": "first run"
+ },
+ {
+  "model": "Gemma 3 12B IT",
+  "provider": "Google",
+  "modelId": "google.gemma-3-12b-it",
+  "ok": true,
+  "output": "2",
+  "usage": {
+   "inputTokens": 21,
+   "outputTokens": 2
+  },
+  "stopReason": "end_turn",
+  "note": "first run"
+ },
+ {
+  "model": "Gemma 3 27B PT",
+  "provider": "Google",
+  "modelId": "google.gemma-3-27b-it",
+  "ok": false,
+  "error": "timeout 45s",
+  "latencyMs": 45000
+ },
+ {
+  "model": "Gemma 3 4B IT",
+  "provider": "Google",
+  "modelId": "google.gemma-3-4b-it",
+  "latencyMs": 4278,
+  "output": "2\n",
+  "usage": {
+   "inputTokens": 21,
+   "outputTokens": 3,
+   "totalTokens": 24
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "MiniMax M2",
+  "provider": "MiniMax",
+  "modelId": "minimax.minimax-m2",
+  "ok": false,
+  "error": "timeout 45s",
+  "latencyMs": 45000
+ },
+ {
+  "model": "MiniMax M2.1",
+  "provider": "MiniMax",
+  "modelId": "minimax.minimax-m2.1",
+  "latencyMs": 4297,
+  "output": "\n\n2",
+  "usage": {
+   "inputTokens": 27,
+   "outputTokens": 24,
+   "totalTokens": 51
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "MiniMax M2.5",
+  "provider": "MiniMax",
+  "modelId": "minimax.minimax-m2.5",
+  "latencyMs": 5000,
+  "output": "\n\n2",
+  "usage": {
+   "inputTokens": 27,
+   "outputTokens": 48,
+   "totalTokens": 75
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "Devstral 2 123B",
+  "provider": "Mistral AI",
+  "modelId": "mistral.devstral-2-123b",
+  "latencyMs": 4666,
+  "output": "2",
+  "usage": {
+   "inputTokens": 16,
+   "outputTokens": 2,
+   "totalTokens": 18
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "Magistral Small 2509",
+  "provider": "Mistral AI",
+  "modelId": "mistral.magistral-small-2509",
+  "latencyMs": 2161,
+  "output": "2",
+  "usage": {
+   "inputTokens": 16,
+   "outputTokens": 2,
+   "totalTokens": 18
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "Ministral 14B 3.0",
+  "provider": "Mistral AI",
+  "modelId": "mistral.ministral-3-14b-instruct",
+  "latencyMs": 4034,
+  "output": "2",
+  "usage": {
+   "inputTokens": 16,
+   "outputTokens": 2,
+   "totalTokens": 18
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "Ministral 3 8B",
+  "provider": "Mistral AI",
+  "modelId": "mistral.ministral-3-8b-instruct",
+  "latencyMs": 3533,
+  "output": "2",
+  "usage": {
+   "inputTokens": 16,
+   "outputTokens": 2,
+   "totalTokens": 18
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "Ministral 3B",
+  "provider": "Mistral AI",
+  "modelId": "mistral.ministral-3-3b-instruct",
+  "latencyMs": 2591,
+  "output": "2",
+  "usage": {
+   "inputTokens": 16,
+   "outputTokens": 2,
+   "totalTokens": 18
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "Mistral Large 3",
+  "provider": "Mistral AI",
+  "modelId": "mistral.mistral-large-3-675b-instruct",
+  "latencyMs": 5201,
+  "output": "2",
+  "usage": {
+   "inputTokens": 16,
+   "outputTokens": 2,
+   "totalTokens": 18
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "Voxtral Mini 3B 2507",
+  "provider": "Mistral AI",
+  "modelId": "mistral.voxtral-mini-3b-2507",
+  "latencyMs": 5889,
+  "output": "**2**",
+  "usage": {
+   "inputTokens": 16,
+   "outputTokens": 4,
+   "totalTokens": 20
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "Voxtral Small 24B 2507",
+  "provider": "Mistral AI",
+  "modelId": "mistral.voxtral-small-24b-2507",
+  "latencyMs": 3386,
+  "output": "2",
+  "usage": {
+   "inputTokens": 16,
+   "outputTokens": 2,
+   "totalTokens": 18
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "Kimi K2 Thinking",
+  "provider": "Moonshot AI",
+  "modelId": "moonshot.kimi-k2-thinking",
+  "latencyMs": 5997,
+  "output": " 2",
+  "usage": {
+   "inputTokens": 25,
+   "outputTokens": 24,
+   "totalTokens": 49
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "Kimi K2.5",
+  "provider": "Moonshot AI",
+  "modelId": "moonshotai.kimi-k2.5",
+  "latencyMs": 5741,
+  "output": " 2",
+  "usage": {
+   "inputTokens": 24,
+   "outputTokens": 2,
+   "totalTokens": 26
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "NVIDIA Nemotron 3 Super 120B A12B",
+  "provider": "NVIDIA",
+  "modelId": "nvidia.nemotron-super-3-120b",
+  "ok": false,
+  "error": "timeout 45s",
+  "latencyMs": 45000
+ },
+ {
+  "model": "NVIDIA Nemotron Nano 12B v2 VL BF16",
+  "provider": "NVIDIA",
+  "modelId": "nvidia.nemotron-nano-12b-v2",
+  "latencyMs": 6242,
+  "output": "2\n",
+  "usage": {
+   "inputTokens": 26,
+   "outputTokens": 3,
+   "totalTokens": 29
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "NVIDIA Nemotron Nano 9B v2",
+  "provider": "NVIDIA",
+  "modelId": "nvidia.nemotron-nano-9b-v2",
+  "latencyMs": 4011,
+  "output": "Okay, the user asked \"1+1=\" and wants the answer as a number. Let me think. The question is straightforward. 1 plus 1 equals 2. I should just provide the number 2. No need for any extra explanation since they specified to reply with only the answer number. So the",
+  "usage": {
+   "inputTokens": 23,
+   "outputTokens": 64,
+   "totalTokens": 87
+  },
+  "stopReason": "max_tokens",
+  "ok": true
+ },
+ {
+  "model": "Nemotron Nano 3 30B",
+  "provider": "NVIDIA",
+  "modelId": "nvidia.nemotron-nano-3-30b",
+  "latencyMs": 5839,
+  "output": "2",
+  "usage": {
+   "inputTokens": 27,
+   "outputTokens": 2,
+   "totalTokens": 29
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "GPT OSS Safeguard 120B",
+  "provider": "OpenAI",
+  "modelId": "openai.gpt-oss-safeguard-120b",
+  "latencyMs": 3907,
+  "output": "2",
+  "usage": {
+   "inputTokens": 82,
+   "outputTokens": 53,
+   "totalTokens": 135
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "GPT OSS Safeguard 20B",
+  "provider": "OpenAI",
+  "modelId": "openai.gpt-oss-safeguard-20b",
+  "latencyMs": 2294,
+  "output": "2",
+  "usage": {
+   "inputTokens": 82,
+   "outputTokens": 32,
+   "totalTokens": 114
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "gpt-oss-120b",
+  "provider": "OpenAI",
+  "modelId": "openai.gpt-oss-120b-1:0",
+  "latencyMs": 5266,
+  "output": "2",
+  "usage": {
+   "inputTokens": 82,
+   "outputTokens": 42,
+   "totalTokens": 124
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "gpt-oss-20b",
+  "provider": "OpenAI",
+  "modelId": "openai.gpt-oss-20b-1:0",
+  "latencyMs": 3763,
+  "output": "2",
+  "usage": {
+   "inputTokens": 82,
+   "outputTokens": 49,
+   "totalTokens": 131
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "Qwen3 235B A22B 2507",
+  "provider": "Qwen",
+  "modelId": "qwen.qwen3-235b-a22b-2507-v1:0",
+  "latencyMs": 5263,
+  "output": "2",
+  "usage": {
+   "inputTokens": 24,
+   "outputTokens": 2,
+   "totalTokens": 26
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "Qwen3 32B (dense)",
+  "provider": "Qwen",
+  "modelId": "qwen.qwen3-32b-v1:0",
+  "latencyMs": 4532,
+  "output": "2",
+  "usage": {
+   "inputTokens": 28,
+   "outputTokens": 2,
+   "totalTokens": 30
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "Qwen3 Coder 480B A35B Instruct",
+  "provider": "Qwen",
+  "modelId": "qwen.qwen3-coder-480b-a35b-v1:0",
+  "latencyMs": 2938,
+  "output": "2",
+  "usage": {
+   "inputTokens": 24,
+   "outputTokens": 2,
+   "totalTokens": 26
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "Qwen3 Next 80B A3B",
+  "provider": "Qwen",
+  "modelId": "qwen.qwen3-next-80b-a3b",
+  "latencyMs": 4835,
+  "output": "2",
+  "usage": {
+   "inputTokens": 24,
+   "outputTokens": 2,
+   "totalTokens": 26
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "Qwen3 VL 235B A22B",
+  "provider": "Qwen",
+  "modelId": "qwen.qwen3-vl-235b-a22b",
+  "latencyMs": 2603,
+  "output": "2",
+  "usage": {
+   "inputTokens": 24,
+   "outputTokens": 2,
+   "totalTokens": 26
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "Qwen3-Coder-30B-A3B-Instruct",
+  "provider": "Qwen",
+  "modelId": "qwen.qwen3-coder-30b-a3b-v1:0",
+  "latencyMs": 2257,
+  "output": "2",
+  "usage": {
+   "inputTokens": 24,
+   "outputTokens": 2,
+   "totalTokens": 26
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "GLM 4.7",
+  "provider": "Z.AI",
+  "modelId": "zai.glm-4.7",
+  "ok": false,
+  "error": "timeout 45s",
+  "latencyMs": 45000
+ },
+ {
+  "model": "GLM 4.7 Flash",
+  "provider": "Z.AI",
+  "modelId": "zai.glm-4.7-flash",
+  "latencyMs": 5511,
+  "output": "2",
+  "usage": {
+   "inputTokens": 17,
+   "outputTokens": 2,
+   "totalTokens": 19
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ },
+ {
+  "model": "GLM 5",
+  "provider": "Z.AI",
+  "modelId": "zai.glm-5",
+  "latencyMs": 3593,
+  "output": "2",
+  "usage": {
+   "inputTokens": 17,
+   "outputTokens": 2,
+   "totalTokens": 19
+  },
+  "stopReason": "end_turn",
+  "ok": true
+ }
+]
